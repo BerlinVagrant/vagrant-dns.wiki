@@ -1,5 +1,3 @@
-# CLI 
-
 Runing `vagrant dns --help` might leave one a bit confused on what command/parameter has which side effects:
 
 ## Overview of which argument triggers what

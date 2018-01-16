@@ -13,7 +13,7 @@ Runing `vagrant dns --help` might leave one a bit confused on what command/param
 | `--status` (**) | no           | no                  | check status   |
 | `--list` (**)   | no           | no                  | no             |
 
-*) Before v2.1.0 `--stop` also rebuilt config
+*) Before v2.1.0 `--stop` also rebuilt config  
 **) Available since v2.1.0
 
 ## Build Config

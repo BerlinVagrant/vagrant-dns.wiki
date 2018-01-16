@@ -1,4 +1,4 @@
-Runing `vagrant dns --help` might leave one a bit confused on what command/parameter has which side effects:
+Running `vagrant dns --help` might leave one a bit confused on what command/parameter has which side effects:
 
 ## Overview of which argument triggers what
 
@@ -20,8 +20,7 @@ Runing `vagrant dns --help` might leave one a bit confused on what command/param
 
 This step does **not** require superuser access.
 
-Updates (add) the current vagrant projetcs dns pattern config into the 
-vagrant-dns registry.
+Updates (add) the current vagrant projects dns pattern config into the  vagrant-dns registry.  
 Creates the resolver files, but does not link them.
 
 ## Manage Installation
@@ -42,7 +41,7 @@ Purge, additionally removes all configuration.
 
 ## Running order
 
-When running a `vangrant dns` command, thinks run this order:
+When running a `vangrant dns` command, things run this order:
 
 1. Build Config
 2. Manage Service
